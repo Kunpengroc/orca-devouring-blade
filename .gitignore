@@ -1,0 +1,22 @@
+# Gradle / build output
+build/
+.gradle/
+*.log
+
+# IntelliJ IDEA / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local modpack / test runtime
+run/
+run-pc/
