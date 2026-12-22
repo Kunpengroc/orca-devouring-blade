@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HNH",
+    "NBN",
+    "HNH"
+  ],
+  "key": {
+    "H": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "B": {
+      "item": "orcasword:feeding_basin_3"
+    }
+  },
+  "result": {
+    "id": "orcasword:feeding_basin_4",
+    "count": 1
+  }
+}

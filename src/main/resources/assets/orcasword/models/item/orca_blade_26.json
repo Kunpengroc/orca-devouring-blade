@@ -1,0 +1,123 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "orcasword:item/orca_blade"
+  },
+  "gui_light": "front",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0,
+        5.0,
+        -6
+      ],
+      "scale": [
+        1.734,
+        1.4025,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0,
+        5.0,
+        -6
+      ],
+      "scale": [
+        1.734,
+        1.4025,
+        0.85
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        6.0,
+        -6
+      ],
+      "scale": [
+        1.3872,
+        1.122,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        6.0,
+        -6
+      ],
+      "scale": [
+        1.3872,
+        1.122,
+        0.68
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4,
+        0.25
+      ],
+      "scale": [
+        1.02,
+        0.825,
+        0.5
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.04,
+        1.65,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        2.04,
+        1.65,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="orcasword"
+version="1.0.0"
+displayName="Orca Devouring Blade"
+description="A living orca-shaped blade that devours food from a feeding basin and grows permanently."
+authors="Emberlight Studio"
+[[dependencies.orcasword]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.orcasword]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

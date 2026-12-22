@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "BWB",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:prismarine_bricks" },
+    "W": { "item": "minecraft:water_bucket" }
+  },
+  "result": {
+    "id": "orcasword:feeding_basin",
+    "count": 1
+  }
+}
